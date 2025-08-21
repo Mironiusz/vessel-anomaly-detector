@@ -1,0 +1,16 @@
+# Ensure shell scripts always use LF line endings
+*.sh text eol=lf
+
+
+# Binary files should be left untouched
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.parquet binary
+*.pkl binary
